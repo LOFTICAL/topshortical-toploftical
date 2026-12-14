@@ -1,13 +1,12 @@
-# My Word Bomb bot
+# My Word Bomb villain bot
 
-A [Word Bomb](https://wordbomb.io) bot that plays by itself and chats in several languages.
+A [Word Bomb](https://wordbomb.io) bot that plays by itself and chats as a cartoon villain using Groq AI.
 
 ## Run
 
-1. Install Node.js 22.12 or newer.
-2. Create an application at https://wordbomb.io/bots, turn **Bot** on, and copy its key.
-3. Copy `.env.example` to `.env` and add your Word Bomb key.
-4. `npm install`
-5. `npm start`
+1. Create an application at https://wordbomb.io/bots, turn **Bot** on, and copy its key.
+2. Create a Groq API key at https://console.groq.com/keys.
+3. Add `WORDBOMB_KEY` and `GROQ_API_KEY` to your host's environment variables (or to a `.env` file).
+4. Build command: `npm install`. Start command: `npm start`.
 
-Never commit `.env`.
+Never commit your keys.
