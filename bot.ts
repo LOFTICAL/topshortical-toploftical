@@ -137,7 +137,7 @@ async function askAI(chat: string, isTwin: boolean): Promise<string> {
 
 const bot = await WordBomb.connect({
   // Very fast typing; lower speed means less delay between characters.
-  typing: { speed: 1800, jitter: 0.02 },
+  typing: { speed: 25000, jitter: 0.01 },
   autoplay: { thinkMs: [600, 1800] },
   acceptFriends: true,
   followInvites: true,
